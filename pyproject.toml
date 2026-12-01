@@ -46,7 +46,7 @@ tractseg = [
   "tractseg",
 ]
 noddi = [
-  "dmri-amico == 2.1.1",
+  "dmri-amico==2.2.0",
   # Required because older amico/setuptools dependency chain
   # imports backports.tarfile (can be removed if amico drops it)
   "backports.tarfile",
